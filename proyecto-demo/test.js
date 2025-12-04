@@ -5,6 +5,19 @@ function test() {
     let failed = 0;
     const tests = [];
 
+
+        // test.js
+    const { suma, resta } = require('./index');
+
+    test('suma 2 + 3 = 5', () => {
+        expect(suma(2, 3)).toBe(5);
+    });
+
+    test('resta 5 - 2 = 3', () => {
+        expect(resta(5, 2)).toBe(3);
+    });
+
+
     // Test 1: Suma básica
     try {
         if (suma(2, 3) === 5) {

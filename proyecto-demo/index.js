@@ -17,6 +17,16 @@ function division(a, b) {
     return a / b;
 }
 
+function suma(a, b) {
+    return a + b;
+}
+
+function resta(a, b) {
+    return a - b;
+}
+
+module.exports = { suma, resta };
+
 console.log("🚀 Aplicación iniciada");
 console.log("➕ Suma(5, 3):", suma(5, 3));
 console.log("➖ Resta(10, 4):", resta(10, 4));

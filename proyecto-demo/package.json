@@ -4,8 +4,8 @@
   "description": "Proyecto demo para aprender CI/CD con GitHub Actions - Clase de Sistemas Operativos",
   "main": "index.js",
   "scripts": {
-    "test": "node test.js",
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "jest"
   },
   "keywords": [
     "ci-cd",
